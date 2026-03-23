@@ -1,53 +1,53 @@
-/**
- * Below are the colors that are used in the app. The colors are defined in the light and dark mode.
- * There are many other ways to style your app. For example, [Nativewind](https://www.nativewind.dev/), [Tamagui](https://tamagui.dev/), [unistyles](https://reactnativeunistyles.vercel.app), etc.
- */
+export interface AppThemeColors {
+  bg: string;
+  surface: string;
+  text: string;
+  muted: string;
+  border: string;
+  primary: string;
+}
 
-import { Platform } from 'react-native';
-
-const tintColorLight = '#0a7ea4';
-const tintColorDark = '#fff';
-
-export const Colors = {
+export const APP_THEME: Record<'light' | 'dark', AppThemeColors> = {
   light: {
-    text: '#11181C',
-    background: '#fff',
-    tint: tintColorLight,
-    icon: '#687076',
-    tabIconDefault: '#687076',
-    tabIconSelected: tintColorLight,
+    bg: '#ffffff',
+    surface: '#f8fafc',
+    text: '#0f172a',
+    muted: '#64748b',
+    border: '#cbd5e1',
+    primary: '#2563eb',
   },
   dark: {
-    text: '#ECEDEE',
-    background: '#151718',
-    tint: tintColorDark,
-    icon: '#9BA1A6',
-    tabIconDefault: '#9BA1A6',
-    tabIconSelected: tintColorDark,
+    bg: '#0b0f1a',
+    surface: '#121826',
+    text: '#e2e8f0',
+    muted: '#94a3b8',
+    border: '#334155',
+    primary: '#60a5fa',
   },
 };
 
-export const Fonts = Platform.select({
-  ios: {
-    /** iOS `UIFontDescriptorSystemDesignDefault` */
-    sans: 'system-ui',
-    /** iOS `UIFontDescriptorSystemDesignSerif` */
-    serif: 'ui-serif',
-    /** iOS `UIFontDescriptorSystemDesignRounded` */
-    rounded: 'ui-rounded',
-    /** iOS `UIFontDescriptorSystemDesignMonospaced` */
-    mono: 'ui-monospace',
+export const Colors = {
+  light: {
+    text: APP_THEME.light.text,
+    background: APP_THEME.light.bg,
+    tint: APP_THEME.light.primary,
+    icon: APP_THEME.light.muted,
+    tabIconDefault: APP_THEME.light.muted,
+    tabIconSelected: APP_THEME.light.primary,
   },
-  default: {
-    sans: 'normal',
-    serif: 'serif',
-    rounded: 'normal',
-    mono: 'monospace',
+  dark: {
+    text: APP_THEME.dark.text,
+    background: APP_THEME.dark.bg,
+    tint: APP_THEME.dark.primary,
+    icon: APP_THEME.dark.muted,
+    tabIconDefault: APP_THEME.dark.muted,
+    tabIconSelected: APP_THEME.dark.primary,
   },
-  web: {
-    sans: "system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif",
-    serif: "Georgia, 'Times New Roman', serif",
-    rounded: "'SF Pro Rounded', 'Hiragino Maru Gothic ProN', Meiryo, 'MS PGothic', sans-serif",
-    mono: "SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace",
-  },
-});
+};
+
+export const Fonts = {
+  sans: 'NotoSansKR',
+  serif: 'NotoSansKR',
+  rounded: 'NotoSansKR',
+  mono: 'NotoSansKR',
+};

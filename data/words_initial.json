@@ -1,0 +1,22 @@
+[
+  { "id": "initial-1", "word": "바나나토마토", "allow": true },
+  { "id": "initial-2", "word": "카메라도라지", "allow": true },
+  { "id": "initial-3", "word": "사이다코코아", "allow": true },
+  { "id": "initial-4", "word": "바구니보자기", "allow": true },
+  { "id": "initial-5", "word": "다리미피아노", "allow": true },
+  { "id": "initial-6", "word": "가로수나루터", "allow": true },
+  { "id": "initial-7", "word": "여우비아기새", "allow": true },
+  { "id": "initial-8", "word": "하수도지우개", "allow": true },
+  { "id": "initial-9", "word": "라디오손수건", "allow": true },
+  { "id": "initial-10", "word": "머리띠나침반", "allow": true },
+  { "id": "initial-11", "word": "종이컵기러기", "allow": true },
+  { "id": "initial-12", "word": "토마토카카오", "allow": true },
+  { "id": "initial-13", "word": "이야기바나나", "allow": true },
+  { "id": "initial-14", "word": "도라지사이다", "allow": true },
+  { "id": "initial-15", "word": "카메라피아노", "allow": true },
+  { "id": "initial-16", "word": "바구니다리미", "allow": true },
+  { "id": "initial-17", "word": "보자기여우비", "allow": true },
+  { "id": "initial-18", "word": "아기새나루터", "allow": true },
+  { "id": "initial-19", "word": "가로수머리띠", "allow": true },
+  { "id": "initial-20", "word": "코코아라디오", "allow": true }
+]

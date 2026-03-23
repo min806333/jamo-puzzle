@@ -1,0 +1,22 @@
+[
+  { "id": "trivia-1", "word": "원칙", "allow": true, "topic": "논리" },
+  { "id": "trivia-2", "word": "법칙", "allow": true, "topic": "과학" },
+  { "id": "trivia-3", "word": "중력", "allow": true, "topic": "물리" },
+  { "id": "trivia-4", "word": "물질", "allow": true, "topic": "화학" },
+  { "id": "trivia-5", "word": "광속", "allow": true, "topic": "우주" },
+  { "id": "trivia-6", "word": "학설", "allow": true, "topic": "역사" },
+  { "id": "trivia-7", "word": "공식", "allow": true, "topic": "수학" },
+  { "id": "trivia-8", "word": "논증", "allow": true, "topic": "철학" },
+  { "id": "trivia-9", "word": "반증", "allow": true, "topic": "과학" },
+  { "id": "trivia-10", "word": "정답", "allow": true, "topic": "퀴즈" },
+  { "id": "trivia-11", "word": "행렬", "allow": true, "topic": "수학" },
+  { "id": "trivia-12", "word": "생략", "allow": true, "topic": "국어" },
+  { "id": "trivia-13", "word": "문법", "allow": true, "topic": "언어" },
+  { "id": "trivia-14", "word": "천문", "allow": true, "topic": "우주" },
+  { "id": "trivia-15", "word": "역학", "allow": true, "topic": "물리" },
+  { "id": "trivia-16", "word": "진동", "allow": true, "topic": "물리" },
+  { "id": "trivia-17", "word": "질량", "allow": true, "topic": "물리" },
+  { "id": "trivia-18", "word": "속력", "allow": true, "topic": "물리" },
+  { "id": "trivia-19", "word": "관측", "allow": true, "topic": "천문" },
+  { "id": "trivia-20", "word": "통찰", "allow": true, "topic": "지식" }
+]

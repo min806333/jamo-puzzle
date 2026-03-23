@@ -8,6 +8,11 @@ node_modules/
 dist/
 web-build/
 expo-env.d.ts
+.android-avd/
+.android-home/
+.android-sdk-home/
+emulator-boot.out.log
+emulator-boot.err.log
 
 # Native
 .kotlin/

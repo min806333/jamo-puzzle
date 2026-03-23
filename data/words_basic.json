@@ -1,0 +1,22 @@
+[
+  { "id": "basic-1", "word": "바나나", "allow": true, "hint": "노란 과일" },
+  { "id": "basic-2", "word": "토마토", "allow": true, "hint": "빨간 열매 채소" },
+  { "id": "basic-3", "word": "라디오", "allow": true, "hint": "소리 방송 기기" },
+  { "id": "basic-4", "word": "손수건", "allow": true, "hint": "손이나 얼굴을 닦는 천" },
+  { "id": "basic-5", "word": "카메라", "allow": true, "hint": "사진 촬영 기기" },
+  { "id": "basic-6", "word": "피아노", "allow": true, "hint": "건반 악기" },
+  { "id": "basic-7", "word": "나침반", "allow": true, "hint": "방향을 가리키는 도구" },
+  { "id": "basic-8", "word": "종이컵", "allow": true, "hint": "종이로 만든 작은 컵" },
+  { "id": "basic-9", "word": "가로수", "allow": true, "hint": "길가에 심은 나무" },
+  { "id": "basic-10", "word": "나루터", "allow": true, "hint": "배 타는 곳" },
+  { "id": "basic-11", "word": "도라지", "allow": true, "hint": "보라색 꽃 식물" },
+  { "id": "basic-12", "word": "지우개", "allow": true, "hint": "글씨 지우는 도구" },
+  { "id": "basic-13", "word": "사이다", "allow": true, "hint": "탄산 음료" },
+  { "id": "basic-14", "word": "코코아", "allow": true, "hint": "달콤한 음료" },
+  { "id": "basic-15", "word": "기러기", "allow": true, "hint": "철새의 한 종류" },
+  { "id": "basic-16", "word": "바구니", "allow": true, "hint": "물건 담는 용기" },
+  { "id": "basic-17", "word": "보자기", "allow": true, "hint": "물건 싸는 천" },
+  { "id": "basic-18", "word": "다리미", "allow": true, "hint": "옷 주름 펴는 도구" },
+  { "id": "basic-19", "word": "하수도", "allow": true, "hint": "오수 배출 시설" },
+  { "id": "basic-20", "word": "여우비", "allow": true, "hint": "해 뜬 날 내리는 비" }
+]

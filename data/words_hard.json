@@ -1,0 +1,22 @@
+[
+  { "id": "hard-1", "word": "철학", "allow": true },
+  { "id": "hard-2", "word": "맥락", "allow": true },
+  { "id": "hard-3", "word": "관점", "allow": true },
+  { "id": "hard-4", "word": "정합", "allow": true },
+  { "id": "hard-5", "word": "난점", "allow": true },
+  { "id": "hard-6", "word": "전략", "allow": true },
+  { "id": "hard-7", "word": "함축", "allow": true },
+  { "id": "hard-8", "word": "역설", "allow": true },
+  { "id": "hard-9", "word": "직관", "allow": true },
+  { "id": "hard-10", "word": "논쟁", "allow": true },
+  { "id": "hard-11", "word": "실험", "allow": true },
+  { "id": "hard-12", "word": "편향", "allow": true },
+  { "id": "hard-13", "word": "확률", "allow": true },
+  { "id": "hard-14", "word": "통념", "allow": true },
+  { "id": "hard-15", "word": "검증", "allow": true },
+  { "id": "hard-16", "word": "상충", "allow": true },
+  { "id": "hard-17", "word": "결핍", "allow": true },
+  { "id": "hard-18", "word": "압축", "allow": true },
+  { "id": "hard-19", "word": "편집", "allow": true },
+  { "id": "hard-20", "word": "단절", "allow": true }
+]

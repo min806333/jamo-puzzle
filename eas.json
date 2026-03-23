@@ -1,0 +1,73 @@
+{
+  "cli": {
+    "version": ">= 18.1.0",
+    "appVersionSource": "remote"
+  },
+  "build": {
+    "development": {
+      "developmentClient": true,
+      "distribution": "internal"
+    },
+    "development-kr": {
+      "extends": "development",
+      "env": {
+        "APP_VARIANT": "ko",
+        "EXPO_PUBLIC_APP_LOCALE": "ko"
+      }
+    },
+    "development-en": {
+      "extends": "development",
+      "env": {
+        "APP_VARIANT": "en",
+        "EXPO_PUBLIC_APP_LOCALE": "en"
+      }
+    },
+    "preview": {
+      "distribution": "internal"
+    },
+    "preview-kr": {
+      "extends": "preview",
+      "env": {
+        "APP_VARIANT": "ko",
+        "EXPO_PUBLIC_APP_LOCALE": "ko"
+      }
+    },
+    "preview-en": {
+      "extends": "preview",
+      "env": {
+        "APP_VARIANT": "en",
+        "EXPO_PUBLIC_APP_LOCALE": "en"
+      }
+    },
+    "production": {
+      "autoIncrement": true
+    },
+    "production-kr": {
+      "extends": "production",
+      "env": {
+        "APP_VARIANT": "ko",
+        "EXPO_PUBLIC_APP_LOCALE": "ko"
+      }
+    },
+    "production-en": {
+      "extends": "production",
+      "env": {
+        "APP_VARIANT": "en",
+        "EXPO_PUBLIC_APP_LOCALE": "en"
+      }
+    }
+  },
+  "submit": {
+    "production": {},
+    "production-kr": {
+      "android": {
+        "track": "internal"
+      }
+    },
+    "production-en": {
+      "android": {
+        "track": "internal"
+      }
+    }
+  }
+}
